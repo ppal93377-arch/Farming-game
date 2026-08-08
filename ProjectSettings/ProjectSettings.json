@@ -1,0 +1,20 @@
+{
+    "m_ObjectHideFlags": 0,
+    "serializedVersion": 2,
+    "m_Rendering": {
+        "m_WireframeMode": 0
+    },
+    "m_Physics": {
+        "m_Gravity": {
+            "x": 0,
+            "y": -9.81,
+            "z": 0
+        }
+    },
+    "m_Time": {
+        "m_TimeScale": 1
+    },
+    "m_Audio": {
+        "m_VolumeSlider": 0.8
+    }
+}

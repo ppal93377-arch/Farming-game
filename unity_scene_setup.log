@@ -1,0 +1,25 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-ELCOT" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] Successfully launched the LicensingClient (PId: 17256)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-ELCOT" at "2026-07-17T08:02:45.4183884Z"
+[Licensing::Client] Error: Code 10 while verifying Licensing Client signature (process Id: 17256, path: "C:/Program Files/Unity 2022.3.22f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.15.0+66d4389
+  Session Id:              7f5e66005c964b84b26a24d99b322193
+  Correlation Id:          8ebc75cc695248b8c9fd89a6ae0f81b1
+  External correlation Id: 4169478710696326330
+  Machine Id:              y/Ms8CNG4YrAUIajb/4n0/0l6rQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ELCOT" (connect: 0.66s, validation: 0.06s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-ELCOT-notifications" at "2026-07-17T08:02:45.5296461Z"
+[Licensing::Module] Connected to LicensingClient (PId: 17256, launch time: 0.01, total connection time: 0.77s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Error: Code 500 while processing request (status: Unable to update licenses. Errors: No ULF license found.,Token not found in cache)
+[Licensing::Client] Error: Code 500 while updating license in client (status: Unable to update licenses. Errors: No ULF license found.,Token not found in cache)
+Built from '2022.3/staging' branch; Version is '2022.3.22f1 (887be4894c44) revision 8944612'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Core' Language: 'en' Physical Memory: 7412 MB
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Module] Error: License is not active (com.unity.editor.headless). HasEntitlements will fail.
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+No valid Unity Editor license found. Please activate your license.
+Exiting without the bug reporter. Application will terminate with return code 1

@@ -1,0 +1,45 @@
+name: Build and deploy Unity WebGL
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build WebGL
+        id: build
+        uses: game-ci/unity-builder@v2
+        with:
+          projectPath: .
+          targetPlatform: WebGL
+          unityVersion: ${{ secrets.UNITY_VERSION }}
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+
+      - name: Upload WebGL build
+        uses: actions/upload-artifact@v3
+        with:
+          name: WebGLBuild
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download build artifact
+        uses: actions/download-artifact@v3
+        with:
+          name: WebGLBuild
+          path: build
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: build

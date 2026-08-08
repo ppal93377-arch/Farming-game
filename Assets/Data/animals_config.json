@@ -1,0 +1,40 @@
+{
+  "animals": [
+    {
+      "animalId": "cow",
+      "animalName": "Cow",
+      "purchaseCost": 500,
+      "dailyFoodCost": 10,
+      "productYield": 1,
+      "productName": "Milk",
+      "productSellPrice": 50,
+      "reproductionChance": 0.1,
+      "healthMax": 100,
+      "happinessMax": 100
+    },
+    {
+      "animalId": "chicken",
+      "animalName": "Chicken",
+      "purchaseCost": 100,
+      "dailyFoodCost": 3,
+      "productYield": 2,
+      "productName": "Eggs",
+      "productSellPrice": 20,
+      "reproductionChance": 0.2,
+      "healthMax": 50,
+      "happinessMax": 100
+    },
+    {
+      "animalId": "goat",
+      "animalName": "Goat",
+      "purchaseCost": 300,
+      "dailyFoodCost": 8,
+      "productYield": 1,
+      "productName": "Cheese",
+      "productSellPrice": 45,
+      "reproductionChance": 0.15,
+      "healthMax": 80,
+      "happinessMax": 100
+    }
+  ]
+}

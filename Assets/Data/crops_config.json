@@ -1,0 +1,56 @@
+{
+  "crops": [
+    {
+      "cropId": "rice",
+      "cropName": "Rice",
+      "growthStages": 4,
+      "hoursPerStage": 12.0,
+      "waterNeeded": 5,
+      "fertilizerNeeded": 2,
+      "seedCost": 30,
+      "harvestYield": 8,
+      "sellPrice": 150,
+      "diseaseChance": 0.1,
+      "compatibleSeasons": ["Spring", "Summer"]
+    },
+    {
+      "cropId": "wheat",
+      "cropName": "Wheat",
+      "growthStages": 4,
+      "hoursPerStage": 10.0,
+      "waterNeeded": 4,
+      "fertilizerNeeded": 2,
+      "seedCost": 25,
+      "harvestYield": 10,
+      "sellPrice": 120,
+      "diseaseChance": 0.08,
+      "compatibleSeasons": ["Spring", "Fall"]
+    },
+    {
+      "cropId": "corn",
+      "cropName": "Corn",
+      "growthStages": 5,
+      "hoursPerStage": 15.0,
+      "waterNeeded": 6,
+      "fertilizerNeeded": 3,
+      "seedCost": 40,
+      "harvestYield": 12,
+      "sellPrice": 200,
+      "diseaseChance": 0.12,
+      "compatibleSeasons": ["Summer"]
+    },
+    {
+      "cropId": "tomato",
+      "cropName": "Tomato",
+      "growthStages": 4,
+      "hoursPerStage": 14.0,
+      "waterNeeded": 5,
+      "fertilizerNeeded": 3,
+      "seedCost": 35,
+      "harvestYield": 15,
+      "sellPrice": 180,
+      "diseaseChance": 0.15,
+      "compatibleSeasons": ["Summer", "Fall"]
+    }
+  ]
+}
